@@ -17,7 +17,9 @@ params:
     - name: github
       url: "https://github.com/AbJ1402"
     - name: CV
-      url: "https://drive.google.com/file/d/1_1Aej8cbj5M17yhMWByYjUBFrPo8-gix/view?usp=sharing"
+      url: "https://drive.google.com/file/d/1aSh37XBfXRSHEx6hpdCH1dbOCgWTX24c/view?usp=sharing"
+    - name: googlescholar
+      url: "https://scholar.google.com/citations?user=5jU6gI8AAAAJ&hl=en"
 
   cover:
     linkFullImages: True
