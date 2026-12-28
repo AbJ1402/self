@@ -7,6 +7,10 @@ draft = false
 weight = 110 
 +++
 
+* [**Creating a Budget with Microsoft Excel**](https://coursera.org/verify/VGSMJLEU0HEO) by Coursera
+
+* [**Deep Learning A-Z 2026: Neural Networks, AI & ChatGPT Prize**](https://ude.my/UC-87e1abba-9575-4c29-988a-e65a59e33ecf) by Udemy
+
 * [**Introduction to Managerial Economics**](https://drive.google.com/file/d/1i8qjsw156rLCvksnMnvymt24AwAOsx3K/view?usp=drive_link) by Indian Institute of Management Bangalore 
 
 * [**Financial Markets**](https://coursera.org/share/0efc31a745fb9805218dbab5c405a6fc) by Yale University
@@ -24,6 +28,8 @@ weight = 110
 * [**Astrobiology and the Search for Extraterrestrial Life**](https://coursera.org/share/37b3c48b450acd4bd2c68a2228b1e45d) by The University of Edinburgh
 
 * [**Classical Cryptosystems and Core Concepts**](https://coursera.org/share/718ae006b3b4264de477aaae26cf1210) by University of Colorado
+
+* [**How to Write a Resume (Project-Centered Course)**](https://coursera.org/verify/X5BA8X6U5Z58) by The State University of New York
 
 * [**Python Data Structures**](https://coursera.org/share/f8862f309a260ef42c268265ba2adb48) by University of Michigan
 
