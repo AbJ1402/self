@@ -1,13 +1,13 @@
 +++
 title = 'Certifications'
-date = 2024-03-11T17:27:04+05:30
+# date = 2024-03-11T17:27:04+05:30
 description = "  "
 summary = "  "
 draft = false
 weight = 110 
 +++
 
-* [**Creating a Budget with Microsoft Excel**](https://coursera.org/verify/VGSMJLEU0HEO) by Coursera
+* [**Creating a Budget with Microsoft Excel**](https://coursera.org/share/386b2e96f8d73947ca86253ae3662596) by Coursera
 
 * [**Deep Learning A-Z 2026: Neural Networks, AI & ChatGPT Prize**](https://ude.my/UC-87e1abba-9575-4c29-988a-e65a59e33ecf) by Udemy
 
