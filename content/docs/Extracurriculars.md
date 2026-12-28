@@ -9,11 +9,11 @@ weight = 104
 
 {{< rawhtml >}}
 <ul>
-    <li><p style="text-align:left;"><strong>Chairperson</strong> Bangalore Chapter at IIST Alumni Association (<a href="uhttps://alumni.iist.org.in/home.dzl">IISTAA</a>)<span style="float:right;"> 2025-Ongoing </span></p></li> 
-    <em>Leading alumni engagement initiatives (chapter events, communications, networking) and contributing to national body efforts for strengthened institute-alumni relations and policy development.</em>
+    <li><p style="text-align:left;"><strong>Chairperson</strong> Bangalore Chapter at IIST Alumni Association (<a href="https://alumni.iist.org.in/home.dzl">IISTAA</a>)<span style="float:right;"> 2025-Ongoing </span></p></li> 
+    <em>Leading a 5-member team to drive alumni engagement initiatives, organizing 3 chapter events while strengthening institute-alumni relations, communications, and networking, and contributing to national body efforts for policy development.</em>
 
     <li><p style="text-align:left;"><strong>Finance Head</strong> at Conscientia 2k19 <span style="float:right;"> 2018–2019 </span></p></li> 
-    <em>Administered the finance team, generated revenue and governed expenditures for the smooth functioning of the tech fest</em>
+    <em>Raised ₹21L+ through sponsorships, merchandise sales, workshops, and tech expos while administering the finance team and governing expenditures and budget for the smooth functioning of the tech fest</em>
 
     <li><p style="text-align:left;"><strong>Organizer</strong> at Diwali Celebrations <span style="float:right;">Fall 2021</span></p></li>
     <em>Organized Konchords (a musical eve), cooked a grand feast for the day, and related festive celebrations</em>

@@ -21,7 +21,7 @@ weight = 103
 >   *Under the supervision of Dr. Kurien Issac K. (IIST)*
 > * **Aim:** To design a rover model capable of carrying out excavation and/or In–Situ Resource Utilisation (ISRU) missions on the moon
 > * **Mission:** Designed a rover for water extraction from the permanently shadowed regions using a microwave generator powered by a reflector system on the rim of the crater
-> * Came in the top 10 in SSC 2021 and won AWS credits worth SGD 500
+> * Placed in the top 10 of 92 teams in SSC 2021 and won AWS credits worth SGD 500
 > * **My contributions:** Worked on the microwave generation system to extract the icy regolith and the reflector system as a source of power for the rover ([*Report Link*](https://drive.google.com/file/d/13QTb13E2Ip-edmZ3Wjpfn6mV5ogqzxZS/view?usp=sharing))
 
 ***
