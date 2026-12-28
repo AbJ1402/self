@@ -1,5 +1,5 @@
 baseURL: "https://abj1402.github.io/self/"
-languageCode: en-us
+locale: en-us
 title: Abhi Jaiswal
 theme: ["PaperMod"]
 
@@ -19,6 +19,7 @@ params:
     - name: CV
       url: "https://drive.google.com/file/d/1aSh37XBfXRSHEx6hpdCH1dbOCgWTX24c/view?usp=sharing"
     - name: googlescholar
+      title: Google Scholar
       url: "https://scholar.google.com/citations?user=5jU6gI8AAAAJ&hl=en"
 
   cover:
